@@ -63,4 +63,8 @@ This project demonstrates how AWS Application Load Balancer supports microservic
 - Monitoring target health and testing application connectivity.
 
 ## Project Screenshots
-click to view 
+[Click to view](Mob%20TG.png) 
+[Click to view](Elec%20TG.png) 
+[Click to view](webpage1.png) 
+[Click to view](webpage2.png) 
+[Click to view](webpage3.png) 
